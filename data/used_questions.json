@@ -964,7 +964,22 @@
     "ct-reg--caracas",
     "cn-are--antigua-and-barbuda",
     "cmp-na-mea--kangchenjunga-mount-kosciuszko",
-    "cmp-country-pop--libya-slovakia"
+    "cmp-country-pop--libya-slovakia",
+    "cn-dem--new-zealand",
+    "na-kin--congo-river",
+    "la-scr--swedish",
+    "el-len--lithium",
+    "cn-cal--france",
+    "la-fam--modern-standard-arabic",
+    "el-per--magnesium",
+    "cn-ccd--central-african-republic",
+    "us-ord--washington",
+    "el-mass--radon",
+    "ct-reg--osaka",
+    "cn-cap--mauritius",
+    "us-are--california",
+    "cmp-country-pop--panama-taiwan",
+    "cmp-ct-pop--luanda-reykjavik"
   ],
-  "last_part": 52
+  "last_part": 53
 }
