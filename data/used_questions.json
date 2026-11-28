@@ -939,7 +939,22 @@
     "la-spk--nahuatl",
     "us-ord--california",
     "cmp-el-mass--rhodium-neptunium",
-    "cmp-ct-pop--venice-amsterdam"
+    "cmp-ct-pop--venice-amsterdam",
+    "el-per--copper",
+    "la-fam--kurdish",
+    "el-grp--sodium",
+    "us-cap--south-dakota",
+    "us-are--utah",
+    "na-det--svalbard",
+    "us-ord--wisconsin",
+    "fa-yr--the-olympics-776",
+    "na-con--angel-falls",
+    "us-abb--mississippi",
+    "cn-drv--sri-lanka",
+    "cn-cur--benin",
+    "cn-iso--nauru",
+    "cmp-na-mea--atacama-sonoran",
+    "cmp-ct-pop--cairo-manila"
   ],
-  "last_part": 51
+  "last_part": 52
 }
