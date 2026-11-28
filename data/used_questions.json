@@ -954,7 +954,17 @@
     "cn-cur--benin",
     "cn-iso--nauru",
     "cmp-na-mea--atacama-sonoran",
-    "cmp-ct-pop--cairo-manila"
+    "cmp-ct-pop--cairo-manila",
+    "us-lci--washington",
+    "el-blk--radium",
+    "la-fam--scottish-gaelic",
+    "la-reg--swedish",
+    "us-cap--connecticut",
+    "fa-yr--penicillin-1928",
+    "ct-reg--caracas",
+    "cn-are--antigua-and-barbuda",
+    "cmp-na-mea--kangchenjunga-mount-kosciuszko",
+    "cmp-country-pop--libya-slovakia"
   ],
   "last_part": 52
 }
