@@ -1029,7 +1029,17 @@
     "ct-lan--dublin",
     "cn-lan--marshall-islands",
     "cmp-ct-pop--colombo-faisalabad",
-    "cmp-la-spk--gujarati-danish"
+    "cmp-la-spk--gujarati-danish",
+    "us-pop--west-virginia",
+    "el-pro--chlorine",
+    "cn-iso--botswana",
+    "el-mass--seaborgium",
+    "cn-drv--united-arab-emirates",
+    "el-r-sym--ac",
+    "cn-are--slovakia",
+    "na-det--lake-victoria",
+    "cmp-fa-yr--louis-pasteur-1822-the-hoover-dam-1936",
+    "cmp-country-area--czechia-namibia"
   ],
   "last_part": 55
 }
