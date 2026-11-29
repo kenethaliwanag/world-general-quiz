@@ -1014,7 +1014,22 @@
     "cn-dem--antigua-and-barbuda",
     "la-spk--amharic",
     "cmp-country-pop--eritrea-iceland",
-    "cmp-country-area--cambodia-dominica"
+    "cmp-country-area--cambodia-dominica",
+    "la-reg--bengali",
+    "us-ord--connecticut",
+    "q164",
+    "el-pro--radium",
+    "us-yr--rhode-island",
+    "us-lci--minnesota",
+    "na-mea--arabian-desert",
+    "ct-con--kuala-lumpur",
+    "na-cou--borneo",
+    "el-sym--tin",
+    "la-fam--persian",
+    "ct-lan--dublin",
+    "cn-lan--marshall-islands",
+    "cmp-ct-pop--colombo-faisalabad",
+    "cmp-la-spk--gujarati-danish"
   ],
-  "last_part": 54
+  "last_part": 55
 }
