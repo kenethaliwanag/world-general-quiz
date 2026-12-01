@@ -338,6 +338,19 @@
       "created_at": "2026-11-30T23:25:27.914284+00:00",
       "published_at": "2026-11-30T23:25:30.145794+00:00",
       "errors": []
+    },
+    {
+      "part_number": 23,
+      "video_file_name": "world_general_knowledge_quiz_part_023_10_questions.mp4",
+      "content_hash": "d4ec021a9551d0402584ada4fef1b30ac119e495c78ca6d03064838d8ea79046",
+      "content_type": "youtube_ten_question_video",
+      "title": "World General Knowledge Quiz | Part 023 | 10 Questions",
+      "youtube_video_id": "btuCC9E_shQ",
+      "upload_status": "uploaded",
+      "privacy_status": "public",
+      "created_at": "2026-12-01T06:37:18.846947+00:00",
+      "published_at": "2026-12-01T06:37:20.943386+00:00",
+      "errors": []
     }
   ]
 }
