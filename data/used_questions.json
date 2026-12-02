@@ -1114,7 +1114,22 @@
     "el-r-sym--er",
     "cn-ccd--samoa",
     "cmp-el-num--xenon-lanthanum",
-    "cmp-us-pop--arkansas-virginia"
+    "cmp-us-pop--arkansas-virginia",
+    "us-are--idaho",
+    "cn-ccd--antigua-and-barbuda",
+    "us-len--alaska",
+    "ct-reg--multan",
+    "la-reg--persian",
+    "cn-lci--sri-lanka",
+    "us-yr--hawaii",
+    "cn-are--libya",
+    "cn-cap--albania",
+    "cn-con--romania",
+    "us-lci--louisiana",
+    "na-kin--angel-falls",
+    "el-sym--uranium",
+    "cmp-us-pop--colorado-massachusetts",
+    "cmp-na-mea--yenisei-huang-he"
   ],
-  "last_part": 58
+  "last_part": 59
 }
