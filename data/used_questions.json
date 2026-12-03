@@ -1154,7 +1154,17 @@
     "us-reg--pennsylvania",
     "us-abb--north-carolina",
     "cmp-el-num--indium-actinium",
-    "cmp-ct-pop--reykjavik-zurich"
+    "cmp-ct-pop--reykjavik-zurich",
+    "na-mea--taiga",
+    "fa-fld--raphael-1483",
+    "us-reg--wisconsin",
+    "cn-cap--south-sudan",
+    "la-reg--quechua",
+    "na-kin--aconcagua",
+    "el-per--promethium",
+    "el-pro--polonium",
+    "cmp-el-num--calcium-germanium",
+    "cmp-fa-yr--marco-polo-1254-lapu-lapu-1521"
   ],
   "last_part": 60
 }
