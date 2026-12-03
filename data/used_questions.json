@@ -1179,7 +1179,17 @@
     "el-mass--carbon",
     "ct-reg--accra",
     "cmp-el-num--helium-holmium",
-    "cmp-country-area--norway-oman"
+    "cmp-country-area--norway-oman",
+    "ct-pop--barcelona",
+    "cn-lan--latvia",
+    "cn-pop--poland",
+    "us-reg--nevada",
+    "cn-len-cap--tripoli",
+    "el-blk--holmium",
+    "la-scr--slovak",
+    "el-len--antimony",
+    "cmp-el-mass--polonium-americium",
+    "cmp-el-num--copernicium-flerovium"
   ],
   "last_part": 61
 }
