@@ -1204,7 +1204,17 @@
     "la-fam--punjabi",
     "ct-pop--sydney",
     "cmp-country-pop--paraguay-zimbabwe",
-    "cmp-us-pop--delaware-rhode-island"
+    "cmp-us-pop--delaware-rhode-island",
+    "el-cat--nihonium",
+    "fa-fld--emilio-aguinaldo-1898",
+    "el-blk--sulfur",
+    "la-reg--english",
+    "fa-cou--lapu-lapu-1521",
+    "la-spk--korean",
+    "ct-con--multan",
+    "us-reg--oklahoma",
+    "cmp-el-mass--krypton-yttrium",
+    "cmp-la-spk--french-swedish"
   ],
   "last_part": 62
 }
