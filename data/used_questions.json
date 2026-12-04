@@ -1189,7 +1189,22 @@
     "la-scr--slovak",
     "el-len--antimony",
     "cmp-el-mass--polonium-americium",
-    "cmp-el-num--copernicium-flerovium"
+    "cmp-el-num--copernicium-flerovium",
+    "ct-reg--paris",
+    "el-pro--darmstadtium",
+    "cn-lan--congo",
+    "na-det--yangtze",
+    "cn-are--zimbabwe",
+    "el-mass--protactinium",
+    "us-yr--montana",
+    "el-per--ruthenium",
+    "cn-lci--vietnam",
+    "na-con--cuba",
+    "fa-yr--photosynthesis-1780",
+    "la-fam--punjabi",
+    "ct-pop--sydney",
+    "cmp-country-pop--paraguay-zimbabwe",
+    "cmp-us-pop--delaware-rhode-island"
   ],
-  "last_part": 61
+  "last_part": 62
 }
