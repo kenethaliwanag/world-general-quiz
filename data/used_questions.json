@@ -1239,7 +1239,22 @@
     "el-pro--technetium",
     "us-pop--north-dakota",
     "cmp-country-area--hungary-norway",
-    "cmp-country-den--japan-sierra-leone"
+    "cmp-country-den--japan-sierra-leone",
+    "cn-cur--solomon-islands",
+    "us-ord--georgia",
+    "q168",
+    "cn-are--ireland",
+    "us-reg--michigan",
+    "us-are--montana",
+    "el-len--technetium",
+    "el-mass--oganesson",
+    "cn-len--vanuatu",
+    "el-cat--manganese",
+    "el-r-sym--bk",
+    "cn-flg--saint-lucia",
+    "us-abb--maryland",
+    "cmp-el-mass--lithium-erbium",
+    "cmp-country-area--moldova-seychelles"
   ],
-  "last_part": 63
+  "last_part": 64
 }
