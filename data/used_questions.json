@@ -1289,7 +1289,22 @@
     "la-fam--czech",
     "fa-fld--penicillin-1928",
     "cmp-el-num--yttrium-holmium",
-    "cmp-country-area--madagascar-romania"
+    "cmp-country-area--madagascar-romania",
+    "la-spk--malay",
+    "cn-drv--pakistan",
+    "ct-lan--wuhan",
+    "la-reg--basque",
+    "na-con--coral-sea",
+    "ct-con--curitiba",
+    "el-blk--erbium",
+    "fa-yr--pompeii-1592",
+    "el-sym--bohrium",
+    "el-grp--lutetium",
+    "us-len--wyoming",
+    "us-reg--delaware",
+    "el-pro--rubidium",
+    "cmp-us-area--indiana-montana",
+    "cmp-fa-yr--the-telephone-1876-philippine-independence-1946"
   ],
-  "last_part": 65
+  "last_part": 66
 }
