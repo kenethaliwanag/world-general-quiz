@@ -1329,7 +1329,17 @@
     "cn-pop--bulgaria",
     "fa-cou--gerard-kuiper-1951",
     "cmp-us-pop--nebraska-wisconsin",
-    "cmp-el-num--rhenium-rutherfordium"
+    "cmp-el-num--rhenium-rutherfordium",
+    "ct-lan--tunis",
+    "us-cap--montana",
+    "cn-dem--ukraine",
+    "cn-cur--china",
+    "us-pop--virginia",
+    "la-spk--tagalog",
+    "el-per--phosphorus",
+    "cn-con--tanzania",
+    "cmp-us-area--connecticut-new-york",
+    "cmp-el-num--oxygen-scandium"
   ],
   "last_part": 67
 }
