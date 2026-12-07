@@ -1314,7 +1314,22 @@
     "el-per--antimony",
     "na-mea--gobi",
     "cmp-country-pop--chad-croatia",
-    "cmp-na-mea--boreal-forest-taiga"
+    "cmp-na-mea--boreal-forest-taiga",
+    "el-pro--plutonium",
+    "el-mass--krypton",
+    "cn-flg--angola",
+    "ct-reg--marseille",
+    "cn-con--greece",
+    "na-det--mount-fuji",
+    "us-are--maryland",
+    "na-mea--amazon-river",
+    "cn-cur--moldova",
+    "cn-cal--australia",
+    "fa-yr--william-harvey-1578",
+    "cn-pop--bulgaria",
+    "fa-cou--gerard-kuiper-1951",
+    "cmp-us-pop--nebraska-wisconsin",
+    "cmp-el-num--rhenium-rutherfordium"
   ],
-  "last_part": 66
+  "last_part": 67
 }
