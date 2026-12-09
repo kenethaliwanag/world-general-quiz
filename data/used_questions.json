@@ -1389,7 +1389,22 @@
     "el-blk--francium",
     "la-scr--uzbek",
     "cmp-el-mass--radon-uranium",
-    "cmp-us-area--alaska-mississippi"
+    "cmp-us-area--alaska-mississippi",
+    "cn-are--bangladesh",
+    "el-blk--arsenic",
+    "cn-dem--portugal",
+    "la-scr--tagalog",
+    "cn-len-cap--dushanbe",
+    "ct-pop--moscow",
+    "na-con--tubbataha-reefs-natural-park",
+    "ct-reg--reykjavik",
+    "na-mea--iceland",
+    "fa-yr--leonardo-da-vinci-1452",
+    "us-abb--iowa",
+    "el-r-sym--mg",
+    "el-sym--scandium",
+    "cmp-el-mass--aluminium-erbium",
+    "cmp-la-spk--gujarati-javanese"
   ],
-  "last_part": 69
+  "last_part": 70
 }
