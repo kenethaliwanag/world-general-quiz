@@ -1404,7 +1404,17 @@
     "el-r-sym--mg",
     "el-sym--scandium",
     "cmp-el-mass--aluminium-erbium",
-    "cmp-la-spk--gujarati-javanese"
+    "cmp-la-spk--gujarati-javanese",
+    "cn-cal--belgium",
+    "na-con--lake-tana",
+    "cn-flg--philippines",
+    "la-reg--guarani",
+    "us-lci--kentucky",
+    "la-spk--modern-standard-arabic",
+    "cn-drv--central-african-republic",
+    "el-per--carbon",
+    "cmp-country-area--oman-papua-new-guinea",
+    "cmp-ct-pop--hangzhou-berlin"
   ],
   "last_part": 70
 }
