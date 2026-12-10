@@ -1429,7 +1429,17 @@
     "cn-cap--monaco",
     "la-scr--quechua",
     "cmp-na-mea--ob-river-danube",
-    "cmp-country-den--honduras-sao-tome-and-principe"
+    "cmp-country-den--honduras-sao-tome-and-principe",
+    "ct-lan--vienna",
+    "us-pop--utah",
+    "us-are--south-carolina",
+    "fa-cou--the-wright-brothers-1867",
+    "ct-cou--mendoza",
+    "na-con--mount-etna",
+    "na-cou--zambezi",
+    "el-len--francium",
+    "cmp-country-den--israel-uzbekistan",
+    "cmp-na-mea--hispaniola-tasmania"
   ],
   "last_part": 71
 }
