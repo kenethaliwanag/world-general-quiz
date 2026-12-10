@@ -1454,7 +1454,17 @@
     "la-spk--greek",
     "us-abb--kansas",
     "cmp-us-area--nebraska-virginia",
-    "cmp-country-area--bulgaria-tonga"
+    "cmp-country-area--bulgaria-tonga",
+    "cn-cap--mauritania",
+    "na-mea--mount-elbrus",
+    "ct-lan--nairobi",
+    "el-grp--mercury",
+    "el-mass--curium",
+    "el-sym--nickel",
+    "la-spk--old-norse",
+    "el-cat--xenon",
+    "cmp-country-den--fiji-georgia",
+    "cmp-us-area--ohio-wyoming"
   ],
   "last_part": 72
 }
