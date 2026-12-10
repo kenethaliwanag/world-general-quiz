@@ -1414,7 +1414,22 @@
     "cn-drv--central-african-republic",
     "el-per--carbon",
     "cmp-country-area--oman-papua-new-guinea",
-    "cmp-ct-pop--hangzhou-berlin"
+    "cmp-ct-pop--hangzhou-berlin",
+    "us-pop--new-jersey",
+    "us-ord--oklahoma",
+    "cn-are--belgium",
+    "cn-con--tajikistan",
+    "cn-cur--united-kingdom",
+    "cn-cal--namibia",
+    "us-cap--tennessee",
+    "el-blk--thorium",
+    "na-cou--denali",
+    "el-r-sym--cl",
+    "us-yr--iowa",
+    "cn-cap--monaco",
+    "la-scr--quechua",
+    "cmp-na-mea--ob-river-danube",
+    "cmp-country-den--honduras-sao-tome-and-principe"
   ],
-  "last_part": 70
+  "last_part": 71
 }
