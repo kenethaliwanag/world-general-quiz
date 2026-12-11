@@ -1489,7 +1489,22 @@
     "la-spk--maori",
     "cn-lan--vietnam",
     "cmp-country-den--china-paraguay",
-    "cmp-us-pop--south-dakota-texas"
+    "cmp-us-pop--south-dakota-texas",
+    "la-fam--french",
+    "us-pop--michigan",
+    "na-det--issyk-kul",
+    "cn-pop--iceland",
+    "ct-pop--dalian",
+    "ct-con--wuhan",
+    "el-mass--antimony",
+    "us-lci--new-jersey",
+    "ct-lan--miami",
+    "us-yr--florida",
+    "cn-dem--sierra-leone",
+    "cn-cap--belarus",
+    "us-abb--texas",
+    "cmp-country-pop--jordan-mauritius",
+    "cmp-na-mea--danube-zambezi"
   ],
-  "last_part": 73
+  "last_part": 74
 }
