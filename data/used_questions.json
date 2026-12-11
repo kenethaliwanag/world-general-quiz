@@ -1504,7 +1504,17 @@
     "cn-cap--belarus",
     "us-abb--texas",
     "cmp-country-pop--jordan-mauritius",
-    "cmp-na-mea--danube-zambezi"
+    "cmp-na-mea--danube-zambezi",
+    "cn-dem--montenegro",
+    "us-ord--minnesota",
+    "la-spk--yoruba",
+    "fa-cou--johann-wolfgang-von-goethe-1749",
+    "la-reg--pashto",
+    "us-len--north-dakota",
+    "el-blk--bohrium",
+    "fa-yr--typhoon-haiyan-2013",
+    "cmp-us-pop--california-wisconsin",
+    "cmp-el-mass--germanium-rutherfordium"
   ],
   "last_part": 74
 }
