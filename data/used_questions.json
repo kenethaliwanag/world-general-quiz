@@ -1464,7 +1464,22 @@
     "la-spk--old-norse",
     "el-cat--xenon",
     "cmp-country-den--fiji-georgia",
-    "cmp-us-area--ohio-wyoming"
+    "cmp-us-area--ohio-wyoming",
+    "el-len--mendelevium",
+    "na-con--sahara",
+    "cn-iso--chad",
+    "el-r-sym--cn",
+    "cn-len-cap--santiago",
+    "cn-ccd--philippines",
+    "cn-dem--bangladesh",
+    "el-mass--silver",
+    "us-pop--illinois",
+    "us-reg--ohio",
+    "el-grp--osmium",
+    "us-yr--oklahoma",
+    "cn-pop--czechia",
+    "cmp-country-pop--kuwait-switzerland",
+    "cmp-us-pop--minnesota-oregon"
   ],
-  "last_part": 72
+  "last_part": 73
 }
