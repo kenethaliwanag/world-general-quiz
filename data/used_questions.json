@@ -1514,7 +1514,22 @@
     "el-blk--bohrium",
     "fa-yr--typhoon-haiyan-2013",
     "cmp-us-pop--california-wisconsin",
-    "cmp-el-mass--germanium-rutherfordium"
+    "cmp-el-mass--germanium-rutherfordium",
+    "us-abb--kentucky",
+    "fa-fld--johannes-kepler-1571",
+    "la-reg--turkish",
+    "ct-cou--karachi",
+    "cn-len--algeria",
+    "na-mea--namib",
+    "cn-are--barbados",
+    "la-scr--mongolian",
+    "cn-cal--nicaragua",
+    "q131",
+    "cn-ccd--iceland",
+    "na-cou--angel-falls",
+    "el-blk--terbium",
+    "cmp-country-den--albania-ecuador",
+    "cmp-country-area--turkmenistan-venezuela"
   ],
-  "last_part": 74
+  "last_part": 75
 }
