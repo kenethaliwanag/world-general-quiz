@@ -1564,7 +1564,22 @@
     "el-grp--hafnium",
     "cn-lan--dominican-republic",
     "cmp-us-pop--delaware-nevada",
-    "cmp-country-pop--bulgaria-cambodia"
+    "cmp-country-pop--bulgaria-cambodia",
+    "ct-cou--suzhou",
+    "us-are--vermont",
+    "cn-cur--chile",
+    "cn-cap--croatia",
+    "cn-cal--ukraine",
+    "us-cap--wisconsin",
+    "cn-lan--zambia",
+    "na-kin--mekong",
+    "us-pop--nevada",
+    "la-reg--kurdish",
+    "q137",
+    "cn-pop--nigeria",
+    "us-reg--tennessee",
+    "cmp-us-pop--oregon-rhode-island",
+    "cmp-la-spk--basque-got"
   ],
-  "last_part": 76
+  "last_part": 77
 }
