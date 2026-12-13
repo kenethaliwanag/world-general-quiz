@@ -1604,7 +1604,17 @@
     "ct-reg--venice",
     "ct-lan--ulaanbaatar",
     "cmp-el-mass--argon-praseodymium",
-    "cmp-us-pop--louisiana-ohio"
+    "cmp-us-pop--louisiana-ohio",
+    "el-pro--seaborgium",
+    "us-lci--new-mexico",
+    "la-scr--gujarati",
+    "fa-fld--tycho-brahe-1546",
+    "el-grp--moscovium",
+    "el-len--strontium",
+    "us-abb--wisconsin",
+    "us-ord--south-carolina",
+    "cmp-country-area--nicaragua-seychelles",
+    "cmp-el-mass--radium-californium"
   ],
   "last_part": 78
 }
