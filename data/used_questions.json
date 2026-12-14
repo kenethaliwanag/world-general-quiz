@@ -1639,7 +1639,22 @@
     "us-reg--utah",
     "us-are--arizona",
     "cmp-country-pop--fiji-north-macedonia",
-    "cmp-us-pop--virginia-wisconsin"
+    "cmp-us-pop--virginia-wisconsin",
+    "cn-lan--mauritius",
+    "la-spk--swedish",
+    "cn-con--canada",
+    "ct-reg--washington-d-c",
+    "us-ord--indiana",
+    "us-abb--michigan",
+    "el-sym--bismuth",
+    "us-reg--vermont",
+    "ct-cou--boston",
+    "la-scr--zulu",
+    "q130",
+    "cn-flg--belarus",
+    "ct-lan--venice",
+    "cmp-na-mea--great-slave-lake-aral-sea",
+    "cmp-el-num--selenium-francium"
   ],
-  "last_part": 79
+  "last_part": 80
 }
