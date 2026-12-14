@@ -1614,7 +1614,22 @@
     "us-abb--wisconsin",
     "us-ord--south-carolina",
     "cmp-country-area--nicaragua-seychelles",
-    "cmp-el-mass--radium-californium"
+    "cmp-el-mass--radium-californium",
+    "ct-lan--hangzhou",
+    "el-per--radon",
+    "cn-dem--guinea",
+    "ct-con--los-angeles",
+    "na-cou--ganges",
+    "q161",
+    "cn-are--georgia",
+    "cn-pop--malawi",
+    "na-mea--mount-vesuvius",
+    "cn-flg--tunisia",
+    "el-grp--thallium",
+    "us-yr--california",
+    "us-cap--north-dakota",
+    "cmp-fa-yr--edwin-hubble-1889-albert-einstein-1921",
+    "cmp-el-mass--niobium-actinium"
   ],
-  "last_part": 78
+  "last_part": 79
 }
