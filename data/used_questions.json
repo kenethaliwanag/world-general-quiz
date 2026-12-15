@@ -1669,7 +1669,17 @@
     "cn-flg--seychelles",
     "fa-fld--juan-luna-1857",
     "cmp-el-mass--caesium-thallium",
-    "cmp-country-den--botswana-netherlands"
+    "cmp-country-den--botswana-netherlands",
+    "us-pop--florida",
+    "us-reg--new-york",
+    "cn-dem--equatorial-guinea",
+    "el-mass--actinium",
+    "na-mea--zambezi",
+    "na-cou--victoria-falls",
+    "us-abb--oregon",
+    "el-r-sym--cu",
+    "cmp-la-spk--polish-malay",
+    "cmp-el-num--thulium-livermorium"
   ],
   "last_part": 81
 }
