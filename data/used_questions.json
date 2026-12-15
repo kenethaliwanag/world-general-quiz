@@ -1654,7 +1654,22 @@
     "cn-flg--belarus",
     "ct-lan--venice",
     "cmp-na-mea--great-slave-lake-aral-sea",
-    "cmp-el-num--selenium-francium"
+    "cmp-el-num--selenium-francium",
+    "cn-iso--romania",
+    "us-abb--tennessee",
+    "cn-dem--seychelles",
+    "el-cat--niobium",
+    "cn-pop--el-salvador",
+    "la-scr--spanish",
+    "el-sym--germanium",
+    "fa-yr--machu-picchu-1911",
+    "la-reg--tagalog",
+    "us-are--kansas",
+    "el-grp--selenium",
+    "cn-flg--seychelles",
+    "fa-fld--juan-luna-1857",
+    "cmp-el-mass--caesium-thallium",
+    "cmp-country-den--botswana-netherlands"
   ],
-  "last_part": 80
+  "last_part": 81
 }
