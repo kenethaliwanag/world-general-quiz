@@ -1679,7 +1679,22 @@
     "us-abb--oregon",
     "el-r-sym--cu",
     "cmp-la-spk--polish-malay",
-    "cmp-el-num--thulium-livermorium"
+    "cmp-el-num--thulium-livermorium",
+    "us-ord--tennessee",
+    "la-reg--dutch",
+    "el-grp--bohrium",
+    "el-blk--zinc",
+    "na-mea--lake-victoria",
+    "cn-iso--sao-tome-and-principe",
+    "cn-drv--netherlands",
+    "cn-dem--iraq",
+    "el-len--thulium",
+    "cn-con--russia",
+    "na-det--mount-hamiguitan-range-wildlife-sanctuary",
+    "cn-ccd--micronesia",
+    "el-r-sym--bi",
+    "cmp-country-area--belize-taiwan",
+    "cmp-fa-yr--the-circulatory-system-1628-julius-caesar-100"
   ],
-  "last_part": 81
+  "last_part": 82
 }
