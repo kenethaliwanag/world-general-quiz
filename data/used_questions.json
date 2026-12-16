@@ -1754,7 +1754,22 @@
     "q156",
     "cn-cur--togo",
     "cmp-us-pop--maryland-south-dakota",
-    "cmp-la-spk--russian-maori"
+    "cmp-la-spk--russian-maori",
+    "us-cap--alaska",
+    "cn-drv--saint-vincent-and-the-grenadines",
+    "el-sym--selenium",
+    "el-pro--tantalum",
+    "cn-cap--tunisia",
+    "na-det--mojave",
+    "cn-flg--panama",
+    "el-blk--protactinium",
+    "us-ord--texas",
+    "us-reg--missouri",
+    "cn-ccd--uzbekistan",
+    "fa-cou--nato-1949",
+    "na-cou--north-sea",
+    "cmp-fa-yr--the-world-bank-1944-william-herschel-1781",
+    "cmp-na-mea--mount-vesuvius-mount-apo"
   ],
-  "last_part": 84
+  "last_part": 85
 }
