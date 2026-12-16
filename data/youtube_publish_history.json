@@ -676,6 +676,19 @@
       "created_at": "2026-12-16T04:51:57.553449+00:00",
       "published_at": "2026-12-16T04:52:00.312824+00:00",
       "errors": []
+    },
+    {
+      "part_number": 49,
+      "video_file_name": "world_general_knowledge_quiz_part_049_10_questions.mp4",
+      "content_hash": "2eafbd0a1f9ea1d46e075291af26535bf8670e870993ed24bd921250b407ea2b",
+      "content_type": "youtube_ten_question_video",
+      "title": "World General Knowledge Quiz | Part 049 | 10 Questions",
+      "youtube_video_id": "JBKx54PbzPc",
+      "upload_status": "uploaded",
+      "privacy_status": "public",
+      "created_at": "2026-12-16T07:50:34.279733+00:00",
+      "published_at": "2026-12-16T07:50:36.013503+00:00",
+      "errors": []
     }
   ]
 }

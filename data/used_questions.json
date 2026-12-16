@@ -1744,7 +1744,17 @@
     "us-reg--idaho",
     "us-len--nevada",
     "cmp-us-pop--michigan-north-carolina",
-    "cmp-fa-yr--the-olympics-776-rosa-parks-1913"
+    "cmp-fa-yr--the-olympics-776-rosa-parks-1913",
+    "us-are--texas",
+    "na-mea--cuba",
+    "us-ord--south-dakota",
+    "fa-cou--the-red-cross-1863",
+    "cn-pop--tajikistan",
+    "cn-cal--algeria",
+    "q156",
+    "cn-cur--togo",
+    "cmp-us-pop--maryland-south-dakota",
+    "cmp-la-spk--russian-maori"
   ],
   "last_part": 84
 }
