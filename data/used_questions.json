@@ -1704,7 +1704,22 @@
     "cn-lan--burkina-faso",
     "na-det--congo-river",
     "cmp-ct-pop--dhaka-bhopal",
-    "cmp-us-pop--arkansas-west-virginia"
+    "cmp-us-pop--arkansas-west-virginia",
+    "el-pro--selenium",
+    "cn-flg--bahamas",
+    "cn-cal--albania",
+    "la-reg--norwegian",
+    "ct-pop--manaus",
+    "cn-are--nigeria",
+    "na-mea--mount-kenya",
+    "us-pop--south-dakota",
+    "us-yr--south-carolina",
+    "us-ord--michigan",
+    "fa-yr--alexander-the-great-356",
+    "el-grp--strontium",
+    "la-fam--tibetan",
+    "cmp-la-spk--french-croatian",
+    "cmp-country-area--djibouti-niger"
   ],
-  "last_part": 82
+  "last_part": 83
 }
