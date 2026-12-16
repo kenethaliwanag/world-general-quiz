@@ -1729,7 +1729,22 @@
     "cn-len-cap--warsaw",
     "cn-dem--lebanon",
     "cmp-country-pop--china-colombia",
-    "cmp-fa-yr--the-metric-system-1795-pompeii-1592"
+    "cmp-fa-yr--the-metric-system-1795-pompeii-1592",
+    "cn-con--australia",
+    "la-fam--hausa",
+    "el-cat--zinc",
+    "us-lci--new-york",
+    "cn-are--dominica",
+    "ct-reg--saint-petersburg",
+    "cn-len-cap--yaren",
+    "la-reg--somali",
+    "el-grp--magnesium",
+    "la-scr--irish",
+    "us-cap--utah",
+    "us-reg--idaho",
+    "us-len--nevada",
+    "cmp-us-pop--michigan-north-carolina",
+    "cmp-fa-yr--the-olympics-776-rosa-parks-1913"
   ],
-  "last_part": 83
+  "last_part": 84
 }
