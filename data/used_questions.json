@@ -1719,7 +1719,17 @@
     "el-grp--strontium",
     "la-fam--tibetan",
     "cmp-la-spk--french-croatian",
-    "cmp-country-area--djibouti-niger"
+    "cmp-country-area--djibouti-niger",
+    "el-sym--promethium",
+    "cn-cap--barbados",
+    "el-r-sym--tl",
+    "cn-drv--congo",
+    "el-pro--californium",
+    "na-mea--ganges",
+    "cn-len-cap--warsaw",
+    "cn-dem--lebanon",
+    "cmp-country-pop--china-colombia",
+    "cmp-fa-yr--the-metric-system-1795-pompeii-1592"
   ],
   "last_part": 83
 }
