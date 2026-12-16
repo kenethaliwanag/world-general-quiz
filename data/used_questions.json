@@ -1779,7 +1779,22 @@
     "us-abb--nebraska",
     "na-mea--lake-titicaca",
     "cmp-country-area--sierra-leone-uruguay",
-    "cmp-country-pop--guinea-kiribati"
+    "cmp-country-pop--guinea-kiribati",
+    "el-r-sym--la",
+    "us-are--florida",
+    "la-reg--sanskrit",
+    "cn-are--sierra-leone",
+    "na-kin--greenland",
+    "us-reg--wyoming",
+    "ct-lan--zurich",
+    "cn-lan--saint-vincent-and-the-grenadines",
+    "el-blk--mendelevium",
+    "el-cat--seaborgium",
+    "cn-cal--pakistan",
+    "cn-cap--germany",
+    "cn-flg--honduras",
+    "cmp-fa-yr--the-refrigerator-1834-nikola-tesla-1856",
+    "cmp-na-mea--mount-fuji-mount-kenya"
   ],
-  "last_part": 85
+  "last_part": 86
 }
