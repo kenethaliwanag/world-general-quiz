@@ -1819,7 +1819,17 @@
     "us-are--alaska",
     "na-cou--tasmania",
     "cmp-na-mea--greenland-svalbard",
-    "cmp-us-pop--ohio-utah"
+    "cmp-us-pop--ohio-utah",
+    "na-cou--sahara",
+    "cn-len-cap--ljubljana",
+    "na-det--gobi",
+    "el-grp--gold",
+    "ct-con--osaka",
+    "us-reg--arkansas",
+    "cn-ccd--angola",
+    "ct-lan--quito",
+    "cmp-country-area--colombia-senegal",
+    "cmp-el-num--cobalt-krypton"
   ],
   "last_part": 87
 }

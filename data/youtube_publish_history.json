@@ -715,6 +715,19 @@
       "created_at": "2026-12-16T23:03:55.931732+00:00",
       "published_at": "2026-12-16T23:03:57.778860+00:00",
       "errors": []
+    },
+    {
+      "part_number": 52,
+      "video_file_name": "world_general_knowledge_quiz_part_052_10_questions.mp4",
+      "content_hash": "0512d31993634324a12fc4cd9f9a8bb16fcb53fbeb3493aae87a2be84e6fadf7",
+      "content_type": "youtube_ten_question_video",
+      "title": "World General Knowledge Quiz | Part 052 | 10 Questions",
+      "youtube_video_id": "TJm22MEQ_L4",
+      "upload_status": "uploaded",
+      "privacy_status": "public",
+      "created_at": "2026-12-17T16:34:40.513191+00:00",
+      "published_at": "2026-12-17T16:34:42.220920+00:00",
+      "errors": []
     }
   ]
 }
