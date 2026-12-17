@@ -1829,7 +1829,22 @@
     "cn-ccd--angola",
     "ct-lan--quito",
     "cmp-country-area--colombia-senegal",
-    "cmp-el-num--cobalt-krypton"
+    "cmp-el-num--cobalt-krypton",
+    "el-r-sym--no",
+    "us-abb--south-carolina",
+    "us-yr--ohio",
+    "us-ord--pennsylvania",
+    "cn-len-cap--san-marino",
+    "us-are--ohio",
+    "el-blk--hafnium",
+    "na-cou--mediterranean-sea",
+    "na-det--kalahari",
+    "la-reg--maori",
+    "la-fam--spanish",
+    "us-lci--wisconsin",
+    "cn-cur--iraq",
+    "cmp-la-spk--javanese-hungarian",
+    "cmp-el-num--radium-tennessine"
   ],
-  "last_part": 87
+  "last_part": 88
 }
