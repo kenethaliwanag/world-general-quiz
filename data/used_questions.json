@@ -1854,7 +1854,22 @@
     "el-grp--xenon",
     "cn-cal--uruguay",
     "cmp-ct-pop--bogota-lisbon",
-    "cmp-country-den--croatia-taiwan"
+    "cmp-country-den--croatia-taiwan",
+    "el-per--tellurium",
+    "q138",
+    "cn-lan--bangladesh",
+    "la-fam--khmer",
+    "cn-ccd--brunei",
+    "us-reg--colorado",
+    "us-lci--michigan",
+    "cn-are--angola",
+    "ct-reg--surat",
+    "na-mea--borneo",
+    "us-pop--connecticut",
+    "cn-len--costa-rica",
+    "us-ord--north-dakota",
+    "cmp-ct-pop--nanjing-seattle",
+    "cmp-us-area--alabama-michigan"
   ],
-  "last_part": 88
+  "last_part": 89
 }
