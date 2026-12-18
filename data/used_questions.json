@@ -1894,7 +1894,17 @@
     "el-sym--nitrogen",
     "la-spk--scottish-gaelic",
     "cmp-us-pop--colorado-missouri",
-    "cmp-el-mass--terbium-radium"
+    "cmp-el-mass--terbium-radium",
+    "ct-con--new-york-city",
+    "la-fam--pali",
+    "q167",
+    "us-are--massachusetts",
+    "us-abb--massachusetts",
+    "el-mass--nickel",
+    "na-kin--baltic-sea",
+    "cn-iso--south-sudan",
+    "cmp-la-spk--bengali-turkmen",
+    "cmp-country-area--sri-lanka-turkmenistan"
   ],
   "last_part": 90
 }
