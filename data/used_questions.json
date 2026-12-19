@@ -1944,7 +1944,17 @@
     "us-abb--idaho",
     "cn-flg--kuwait",
     "cmp-ct-pop--luanda-marseille",
-    "cmp-el-num--cerium-holmium"
+    "cmp-el-num--cerium-holmium",
+    "ct-pop--mumbai",
+    "cn-drv--gabon",
+    "el-r-sym--lr",
+    "la-scr--polish",
+    "ct-lan--seattle",
+    "fa-fld--katipunan-1892",
+    "na-kin--lake-tana",
+    "la-reg--french",
+    "cmp-country-pop--bangladesh-spain",
+    "cmp-us-pop--michigan-new-hampshire"
   ],
   "last_part": 92
 }
