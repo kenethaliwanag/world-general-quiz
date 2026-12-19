@@ -1919,7 +1919,17 @@
     "cn-pop--laos",
     "us-reg--massachusetts",
     "cmp-el-mass--europium-holmium",
-    "cmp-ct-pop--vientiane-valparaiso"
+    "cmp-ct-pop--vientiane-valparaiso",
+    "la-reg--welsh",
+    "ct-cou--hanoi",
+    "el-blk--silver",
+    "el-pro--silicon",
+    "us-are--rhode-island",
+    "el-grp--iridium",
+    "cn-drv--ukraine",
+    "el-r-sym--md",
+    "cmp-el-mass--promethium-californium",
+    "cmp-us-area--california-minnesota"
   ],
   "last_part": 91
 }
