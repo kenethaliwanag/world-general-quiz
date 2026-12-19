@@ -1904,7 +1904,22 @@
     "na-kin--baltic-sea",
     "cn-iso--south-sudan",
     "cmp-la-spk--bengali-turkmen",
-    "cmp-country-area--sri-lanka-turkmenistan"
+    "cmp-country-area--sri-lanka-turkmenistan",
+    "cn-lan--turkey",
+    "el-grp--meitnerium",
+    "us-abb--florida",
+    "us-are--missouri",
+    "fa-yr--mahatma-gandhi-1915",
+    "cn-con--bhutan",
+    "na-kin--black-sea",
+    "cn-flg--saint-vincent-and-the-grenadines",
+    "ct-lan--marseille",
+    "el-sym--cadmium",
+    "la-scr--turkmen",
+    "cn-pop--laos",
+    "us-reg--massachusetts",
+    "cmp-el-mass--europium-holmium",
+    "cmp-ct-pop--vientiane-valparaiso"
   ],
-  "last_part": 90
+  "last_part": 91
 }
