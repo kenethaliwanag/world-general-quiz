@@ -1954,7 +1954,22 @@
     "na-kin--lake-tana",
     "la-reg--french",
     "cmp-country-pop--bangladesh-spain",
-    "cmp-us-pop--michigan-new-hampshire"
+    "cmp-us-pop--michigan-new-hampshire",
+    "us-len--new-hampshire",
+    "us-are--indiana",
+    "us-abb--new-jersey",
+    "cn-dem--spain",
+    "cn-flg--belgium",
+    "cn-con--brunei",
+    "us-cap--south-carolina",
+    "la-reg--fijian",
+    "us-ord--missouri",
+    "el-len--protactinium",
+    "el-mass--indium",
+    "na-kin--madagascar",
+    "cn-pop--slovakia",
+    "cmp-na-mea--great-britain-cuba",
+    "cmp-ct-pop--nagoya-harbin"
   ],
-  "last_part": 92
+  "last_part": 93
 }
