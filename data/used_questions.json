@@ -2044,7 +2044,17 @@
     "cn-ccd--italy",
     "cn-flg--ukraine",
     "cmp-el-num--iridium-curium",
-    "cmp-us-pop--colorado-connecticut"
+    "cmp-us-pop--colorado-connecticut",
+    "cn-cur--croatia",
+    "ct-pop--lima",
+    "cn-len--mauritania",
+    "el-sym--californium",
+    "la-spk--croatian",
+    "el-cat--dysprosium",
+    "na-kin--issyk-kul",
+    "us-ord--arkansas",
+    "cmp-country-pop--comoros-cyprus",
+    "cmp-el-mass--selenium-oganesson"
   ],
   "last_part": 96
 }
