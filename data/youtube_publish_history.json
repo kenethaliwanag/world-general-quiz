@@ -819,6 +819,19 @@
       "created_at": "2026-12-20T19:56:59.378263+00:00",
       "published_at": "2026-12-20T19:57:01.296583+00:00",
       "errors": []
+    },
+    {
+      "part_number": 60,
+      "video_file_name": "world_general_knowledge_quiz_part_060_10_questions.mp4",
+      "content_hash": "6c284b4a446583611af7db9d2da6bab28bbd87a8dc44b0ddd07613ea37aaec36",
+      "content_type": "youtube_ten_question_video",
+      "title": "World General Knowledge Quiz | Part 060 | 10 Questions",
+      "youtube_video_id": "bu1crOcy2d4",
+      "upload_status": "uploaded",
+      "privacy_status": "public",
+      "created_at": "2026-12-21T19:54:08.296187+00:00",
+      "published_at": "2026-12-21T19:54:10.780233+00:00",
+      "errors": []
     }
   ]
 }
