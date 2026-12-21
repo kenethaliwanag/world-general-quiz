@@ -2004,7 +2004,22 @@
     "la-spk--pashto",
     "fa-fld--neil-armstrong-1930",
     "cmp-na-mea--caribbean-sea-red-sea",
-    "cmp-country-area--georgia-slovakia"
+    "cmp-country-area--georgia-slovakia",
+    "el-pro--moscovium",
+    "us-pop--hawaii",
+    "el-per--tantalum",
+    "ct-con--johannesburg",
+    "cn-lan--montenegro",
+    "ct-reg--foshan",
+    "cn-iso--central-african-republic",
+    "cn-len-cap--port-au-prince",
+    "cn-cur--monaco",
+    "la-reg--amharic",
+    "na-kin--coral-sea",
+    "fa-yr--martin-luther-king-jr-1964",
+    "el-blk--copper",
+    "cmp-country-den--mozambique-tanzania",
+    "cmp-el-num--holmium-tantalum"
   ],
-  "last_part": 94
+  "last_part": 95
 }
