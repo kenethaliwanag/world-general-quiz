@@ -2119,7 +2119,17 @@
     "la-fam--swedish",
     "us-cap--texas",
     "cmp-ct-pop--toronto-seville",
-    "cmp-country-area--austria-liechtenstein"
+    "cmp-country-area--austria-liechtenstein",
+    "el-grp--yttrium",
+    "cn-cal--marshall-islands",
+    "el-pro--erbium",
+    "cn-iso--mexico",
+    "cn-drv--india",
+    "ct-con--recife",
+    "us-reg--maryland",
+    "cn-cur--portugal",
+    "cmp-us-area--oregon-wyoming",
+    "cmp-la-spk--zulu-scottish-gaelic"
   ],
   "last_part": 99
 }
