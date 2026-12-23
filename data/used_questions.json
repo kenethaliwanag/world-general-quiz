@@ -2144,7 +2144,17 @@
     "ct-lan--salvador",
     "cn-cur--honduras",
     "cmp-us-area--california-ohio",
-    "cmp-el-num--bromine-thorium"
+    "cmp-el-num--bromine-thorium",
+    "na-cou--mount-everest",
+    "us-cap--alabama",
+    "la-scr--swahili",
+    "us-ord--oregon",
+    "na-mea--great-bear-lake",
+    "cn-are--kiribati",
+    "cn-lan--hungary",
+    "cn-dem--bhutan",
+    "cmp-el-num--silicon-sulfur",
+    "cmp-country-area--albania-vietnam"
   ],
   "last_part": 100
 }
