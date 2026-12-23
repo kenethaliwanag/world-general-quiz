@@ -2129,7 +2129,22 @@
     "us-reg--maryland",
     "cn-cur--portugal",
     "cmp-us-area--oregon-wyoming",
-    "cmp-la-spk--zulu-scottish-gaelic"
+    "cmp-la-spk--zulu-scottish-gaelic",
+    "na-mea--yosemite-falls",
+    "ct-cou--bogota",
+    "cn-flg--liberia",
+    "la-fam--swahili",
+    "cn-len-cap--managua",
+    "el-grp--cobalt",
+    "cn-drv--switzerland",
+    "la-spk--burmese",
+    "na-det--mount-apo",
+    "q141",
+    "cn-lan--lesotho",
+    "ct-lan--salvador",
+    "cn-cur--honduras",
+    "cmp-us-area--california-ohio",
+    "cmp-el-num--bromine-thorium"
   ],
-  "last_part": 99
+  "last_part": 100
 }
