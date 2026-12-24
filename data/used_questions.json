@@ -2154,7 +2154,22 @@
     "cn-lan--hungary",
     "cn-dem--bhutan",
     "cmp-el-num--silicon-sulfur",
-    "cmp-country-area--albania-vietnam"
+    "cmp-country-area--albania-vietnam",
+    "cn-len-cap--singapore",
+    "ct-lan--tokyo",
+    "el-pro--osmium",
+    "us-yr--michigan",
+    "cn-len--germany",
+    "cn-dem--suriname",
+    "cn-pop--ukraine",
+    "la-scr--somali",
+    "cn-iso--mongolia",
+    "ct-reg--bilbao",
+    "us-ord--nebraska",
+    "fa-fld--frederick-banting-1921",
+    "la-fam--bulgarian",
+    "cmp-country-pop--brazil-djibouti",
+    "cmp-country-den--lebanon-qatar"
   ],
-  "last_part": 100
+  "last_part": 101
 }
