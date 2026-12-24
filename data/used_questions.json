@@ -2179,7 +2179,22 @@
     "q127",
     "cn-iso--azerbaijan",
     "cmp-country-area--bahrain-vietnam",
-    "cmp-us-pop--kansas-texas"
+    "cmp-us-pop--kansas-texas",
+    "fa-yr--albert-einstein-1905",
+    "el-pro--flerovium",
+    "us-pop--alabama",
+    "la-fam--tongan",
+    "us-reg--alaska",
+    "el-cat--hassium",
+    "us-yr--arkansas",
+    "cn-lan--eritrea",
+    "us-ord--delaware",
+    "cn-pop--georgia",
+    "el-mass--rhodium",
+    "ct-reg--johannesburg",
+    "ct-con--faisalabad",
+    "cmp-el-mass--silicon-copernicium",
+    "cmp-country-den--kenya-south-sudan"
   ],
-  "last_part": 101
+  "last_part": 102
 }
