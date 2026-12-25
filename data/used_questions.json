@@ -2244,7 +2244,17 @@
     "el-r-sym--v",
     "us-len--nebraska",
     "cmp-us-pop--idaho-louisiana",
-    "cmp-na-mea--vinson-massif-mount-apo"
+    "cmp-na-mea--vinson-massif-mount-apo",
+    "cn-cal--paraguay",
+    "el-r-sym--ds",
+    "us-pop--idaho",
+    "us-cap--arizona",
+    "cn-cap--sao-tome-and-principe",
+    "cn-cur--fiji",
+    "q143",
+    "ct-pop--tbilisi",
+    "cmp-fa-yr--the-second-world-war-1939-martin-luther-king-jr-1964",
+    "cmp-us-area--arizona-oklahoma"
   ],
   "last_part": 104
 }
