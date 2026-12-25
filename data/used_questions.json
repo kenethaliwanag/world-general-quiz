@@ -2219,7 +2219,17 @@
     "el-len--roentgenium",
     "us-pop--montana",
     "cmp-us-pop--massachusetts-virginia",
-    "cmp-la-spk--kazakh-turkmen"
+    "cmp-la-spk--kazakh-turkmen",
+    "cn-dem--palestine",
+    "cn-len--ukraine",
+    "cn-cal--rwanda",
+    "na-det--huang-he",
+    "cn-pop--benin",
+    "na-mea--congo-basin",
+    "na-kin--tasmania",
+    "el-r-sym--fe",
+    "cmp-la-spk--portuguese-thai",
+    "cmp-na-mea--matterhorn-chimborazo"
   ],
   "last_part": 103
 }

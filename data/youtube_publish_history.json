@@ -923,6 +923,19 @@
       "created_at": "2026-12-24T21:12:16.599596+00:00",
       "published_at": "2026-12-24T21:12:18.750587+00:00",
       "errors": []
+    },
+    {
+      "part_number": 68,
+      "video_file_name": "world_general_knowledge_quiz_part_068_10_questions.mp4",
+      "content_hash": "d572c2843c9beb097e3a33f5911c7c7ceab7478d39f17bfdc49f90c788785054",
+      "content_type": "youtube_ten_question_video",
+      "title": "World General Knowledge Quiz | Part 068 | 10 Questions",
+      "youtube_video_id": "UpPpkDQNmjU",
+      "upload_status": "uploaded",
+      "privacy_status": "public",
+      "created_at": "2026-12-25T17:22:57.416052+00:00",
+      "published_at": "2026-12-25T17:22:59.395912+00:00",
+      "errors": []
     }
   ]
 }
