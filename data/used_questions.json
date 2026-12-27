@@ -2344,7 +2344,17 @@
     "cn-len-cap--nouakchott",
     "cn-len--new-zealand",
     "cmp-us-area--colorado-minnesota",
-    "cmp-country-pop--ireland-myanmar"
+    "cmp-country-pop--ireland-myanmar",
+    "el-blk--cadmium",
+    "cn-lan--oman",
+    "el-grp--silver",
+    "q126",
+    "cn-cur--yemen",
+    "cn-are--malawi",
+    "na-det--mount-vesuvius",
+    "na-mea--pacific-ocean",
+    "cmp-la-spk--nahuatl-latin",
+    "cmp-na-mea--lake-tanganyika-great-bear-lake"
   ],
   "last_part": 108
 }
