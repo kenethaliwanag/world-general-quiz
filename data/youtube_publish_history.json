@@ -1001,6 +1001,19 @@
       "created_at": "2026-12-27T20:32:03.643560+00:00",
       "published_at": "2026-12-27T20:32:05.785548+00:00",
       "errors": []
+    },
+    {
+      "part_number": 74,
+      "video_file_name": "world_general_knowledge_quiz_part_074_10_questions.mp4",
+      "content_hash": "a390169c0cbe797b58c9efb42b4a87e20b28a4024a33df3dc055f1867717dedd",
+      "content_type": "youtube_ten_question_video",
+      "title": "World General Knowledge Quiz | Part 074 | 10 Questions",
+      "youtube_video_id": "1rvnxJb3J6I",
+      "upload_status": "uploaded",
+      "privacy_status": "public",
+      "created_at": "2026-12-28T20:50:15.220735+00:00",
+      "published_at": "2026-12-28T20:50:17.456000+00:00",
+      "errors": []
     }
   ]
 }
