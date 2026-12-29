@@ -1027,6 +1027,19 @@
       "created_at": "2026-12-29T00:36:28.184992+00:00",
       "published_at": "2026-12-29T00:36:30.168578+00:00",
       "errors": []
+    },
+    {
+      "part_number": 76,
+      "video_file_name": "world_general_knowledge_quiz_part_076_10_questions.mp4",
+      "content_hash": "509fd647bc4836a31f9344885c6d2247e2bd8f1d56acf7dee51ca2dd4fc03480",
+      "content_type": "youtube_ten_question_video",
+      "title": "World General Knowledge Quiz | Part 076 | 10 Questions",
+      "youtube_video_id": "J9l9llp_Y_g",
+      "upload_status": "uploaded",
+      "privacy_status": "public",
+      "created_at": "2026-12-29T17:59:38.585630+00:00",
+      "published_at": "2026-12-29T17:59:41.175698+00:00",
+      "errors": []
     }
   ]
 }

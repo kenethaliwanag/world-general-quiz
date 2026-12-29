@@ -2419,7 +2419,17 @@
     "us-pop--texas",
     "ct-cou--fortaleza",
     "cmp-el-mass--hydrogen-protactinium",
-    "cmp-el-num--mercury-livermorium"
+    "cmp-el-num--mercury-livermorium",
+    "cn-cur--montenegro",
+    "la-reg--afrikaans",
+    "us-len--south-carolina",
+    "cn-dem--bulgaria",
+    "na-det--cuba",
+    "us-ord--florida",
+    "us-yr--mississippi",
+    "el-cat--lithium",
+    "cmp-us-pop--california-florida",
+    "cmp-country-area--afghanistan-russia"
   ],
   "last_part": 111
 }
