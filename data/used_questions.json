@@ -2379,7 +2379,22 @@
     "cn-dem--vietnam",
     "el-pro--antimony",
     "cmp-country-pop--barbados-united-states",
-    "cmp-ct-pop--rio-de-janeiro-boston"
+    "cmp-ct-pop--rio-de-janeiro-boston",
+    "us-len--kansas",
+    "el-cat--praseodymium",
+    "cn-drv--maldives",
+    "us-cap--oregon",
+    "ct-lan--glasgow",
+    "us-yr--virginia",
+    "fa-cou--homer-750",
+    "us-ord--arizona",
+    "cn-len--bahamas",
+    "na-cou--arabian-desert",
+    "el-blk--silicon",
+    "cn-are--iran",
+    "us-are--kentucky",
+    "cmp-country-area--kazakhstan-singapore",
+    "cmp-el-mass--antimony-dysprosium"
   ],
-  "last_part": 109
+  "last_part": 110
 }
