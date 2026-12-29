@@ -2429,7 +2429,22 @@
     "us-yr--mississippi",
     "el-cat--lithium",
     "cmp-us-pop--california-florida",
-    "cmp-country-area--afghanistan-russia"
+    "cmp-country-area--afghanistan-russia",
+    "fa-fld--william-shakespeare-1564",
+    "ct-pop--mexico-city",
+    "cn-cal--barbados",
+    "la-reg--pali",
+    "na-mea--madagascar",
+    "cn-ccd--liechtenstein",
+    "el-mass--thulium",
+    "el-sym--neodymium",
+    "el-blk--tellurium",
+    "ct-lan--kyoto",
+    "la-fam--amharic",
+    "fa-cou--edwin-hubble-1889",
+    "ct-reg--ahmedabad",
+    "cmp-la-spk--yoruba-quechua",
+    "cmp-country-den--estonia-saudi-arabia"
   ],
-  "last_part": 111
+  "last_part": 112
 }
