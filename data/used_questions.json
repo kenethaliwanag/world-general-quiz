@@ -2404,7 +2404,22 @@
     "fa-fld--the-first-moon-landing-1969",
     "el-mass--thallium",
     "cmp-country-pop--honduras-nauru",
-    "cmp-us-pop--florida-new-mexico"
+    "cmp-us-pop--florida-new-mexico",
+    "la-reg--portuguese",
+    "cn-dem--yemen",
+    "ct-lan--johannesburg",
+    "el-sym--oganesson",
+    "cn-lan--thailand",
+    "cn-cal--india",
+    "el-len--helium",
+    "cn-cur--bhutan",
+    "fa-yr--watson-and-crick-1953",
+    "el-per--barium",
+    "cn-con--malta",
+    "us-pop--texas",
+    "ct-cou--fortaleza",
+    "cmp-el-mass--hydrogen-protactinium",
+    "cmp-el-num--mercury-livermorium"
   ],
-  "last_part": 110
+  "last_part": 111
 }
