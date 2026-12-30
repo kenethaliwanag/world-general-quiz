@@ -2494,7 +2494,17 @@
     "el-per--lithium",
     "cn-cal--greece",
     "cmp-country-den--estonia-kenya",
-    "cmp-el-num--silver-tantalum"
+    "cmp-el-num--silver-tantalum",
+    "us-are--north-dakota",
+    "la-reg--zulu",
+    "ct-cou--bilbao",
+    "fa-cou--jane-austen-1775",
+    "ct-pop--osaka",
+    "us-cap--california",
+    "la-scr--lao",
+    "cn-len--morocco",
+    "cmp-country-den--madagascar-tuvalu",
+    "cmp-el-mass--selenium-molybdenum"
   ],
   "last_part": 114
 }
