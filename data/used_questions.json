@@ -2479,7 +2479,22 @@
     "el-r-sym--mc",
     "el-sym--chromium",
     "cmp-country-pop--peru-trinidad-and-tobago",
-    "cmp-la-spk--portuguese-czech"
+    "cmp-la-spk--portuguese-czech",
+    "ct-lan--shenzhen",
+    "na-cou--greenland",
+    "el-blk--iridium",
+    "us-abb--georgia",
+    "fa-cou--colosseum-80",
+    "la-spk--got",
+    "ct-pop--jaipur",
+    "cn-cur--denmark",
+    "cn-drv--palestine",
+    "cn-con--belize",
+    "cn-flg--malawi",
+    "el-per--lithium",
+    "cn-cal--greece",
+    "cmp-country-den--estonia-kenya",
+    "cmp-el-num--silver-tantalum"
   ],
-  "last_part": 113
+  "last_part": 114
 }
