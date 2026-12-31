@@ -1079,6 +1079,19 @@
       "created_at": "2026-12-30T21:59:13.865031+00:00",
       "published_at": "2026-12-30T21:59:17.090362+00:00",
       "errors": []
+    },
+    {
+      "part_number": 80,
+      "video_file_name": "world_general_knowledge_quiz_part_080_10_questions.mp4",
+      "content_hash": "6c0d6d45a993c5391057f818b007b3a6a15933880b385e41f66bf29191fd22ad",
+      "content_type": "youtube_ten_question_video",
+      "title": "World General Knowledge Quiz | Part 080 | 10 Questions",
+      "youtube_video_id": "z2Lb_epp7MI",
+      "upload_status": "uploaded",
+      "privacy_status": "public",
+      "created_at": "2026-12-31T17:58:26.064620+00:00",
+      "published_at": "2026-12-31T17:58:28.206553+00:00",
+      "errors": []
     }
   ]
 }
