@@ -2554,7 +2554,22 @@
     "na-det--north-sea",
     "cn-con--philippines",
     "cmp-na-mea--borneo-great-britain",
-    "cmp-el-num--platinum-flerovium"
+    "cmp-el-num--platinum-flerovium",
+    "us-pop--arkansas",
+    "cn-lan--palestine",
+    "q157",
+    "fa-cou--the-chernobyl-disaster-1986",
+    "la-scr--hungarian",
+    "cn-cur--saint-lucia",
+    "us-are--wisconsin",
+    "cn-drv--venezuela",
+    "cn-ccd--armenia",
+    "la-fam--korean",
+    "la-spk--slovak",
+    "na-mea--lake-chad",
+    "cn-cap--myanmar",
+    "cmp-country-den--lesotho-south-sudan",
+    "cmp-el-mass--nitrogen-fluorine"
   ],
-  "last_part": 116
+  "last_part": 117
 }
