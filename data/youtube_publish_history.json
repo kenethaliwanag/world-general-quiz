@@ -1105,6 +1105,19 @@
       "created_at": "2026-12-31T21:52:09.930222+00:00",
       "published_at": "2026-12-31T21:52:11.608858+00:00",
       "errors": []
+    },
+    {
+      "part_number": 82,
+      "video_file_name": "world_general_knowledge_quiz_part_082_10_questions.mp4",
+      "content_hash": "77269a88e1748cb697397c8c6d20e286f0996b5720e3bd9392d24976ccfcdf2b",
+      "content_type": "youtube_ten_question_video",
+      "title": "World General Knowledge Quiz | Part 082 | 10 Questions",
+      "youtube_video_id": "mtH3HYrHtYM",
+      "upload_status": "uploaded",
+      "privacy_status": "public",
+      "created_at": "2027-01-01T18:11:43.489166+00:00",
+      "published_at": "2027-01-01T18:11:45.865053+00:00",
+      "errors": []
     }
   ]
 }
