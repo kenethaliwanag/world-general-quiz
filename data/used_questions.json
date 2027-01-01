@@ -2579,7 +2579,22 @@
     "el-mass--platinum",
     "la-scr--kazakh",
     "cmp-la-spk--turkmen-lao",
-    "cmp-country-pop--saint-lucia-singapore"
+    "cmp-country-pop--saint-lucia-singapore",
+    "cn-iso--russia",
+    "el-per--ytterbium",
+    "fa-fld--first-republic-of-the-philippines-1899",
+    "la-scr--tongan",
+    "cn-drv--latvia",
+    "na-mea--danube",
+    "el-cat--thorium",
+    "el-grp--rubidium",
+    "us-reg--south-carolina",
+    "cn-are--guyana",
+    "cn-len-cap--ngerulmud",
+    "cn-flg--kazakhstan",
+    "na-con--lake-chad",
+    "cmp-country-area--eswatini-taiwan",
+    "cmp-ct-pop--porto-alegre-varanasi"
   ],
-  "last_part": 117
+  "last_part": 118
 }
